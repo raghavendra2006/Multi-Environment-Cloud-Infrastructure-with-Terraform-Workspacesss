@@ -532,9 +532,3 @@ Modules are designed to be:
 - **Self-contained**: Each module manages its own resources
 - **Configurable**: All sizing/behavior controlled via input variables
 - **Environment-aware**: Production-specific features (Multi-AZ, monitoring) enabled via variables
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
